@@ -14,7 +14,7 @@ Belt System
 
 Castle Chess uses a belt system, similar to martial arts, to track student advancement. All belts have qualifications based on a USCF rating criteria. The early belts, white, gray, and yellow, can also be achieved based on instructor assessment and recommendation. 
 
-The belt system is described in more detail http://www.sacastle.org/belts.html[here]
+The belt system is described in more detail http://www.sacastle.org/belts.html[here].
 
 Eligibility
 ~~~~~~~~~~~

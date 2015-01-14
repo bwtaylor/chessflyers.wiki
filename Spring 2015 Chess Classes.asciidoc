@@ -4,6 +4,10 @@ Castle Chess is pleased to offer after school chess classes at the schools liste
 
 Registration
 ~~~~~~~~~~~~
-For NISD classes, register here. For NEISD, you have to use the https://communityed.neisd.net[NEISD Community Education] site.
+For NISD classes, register and pay here. For NEISD, you have to use their https://communityed.neisd.net[NEISD Community Education] site.
 
-To register for an NISD class, you'll need to log in. If it's your first time here, you'll have to https://castle-chess.org/users/sign_in[Sign Up] and follow the instructions in the validation email. Once logged in, from the main dashboard page, you'll add your kids via "create player". This puts them under your guardian roster and now they can register for Castle Chess events like classes or tournaments. You'll see the NISD classes all listed. Pick the class for your school and register your kids. Pay here via credit/check card or PayPal. 
+To register using this site, follow thee three easy steps:
+# Sign In. You may have to https://castle-chess.org/users/sign_in[Sign Up] and repond to a validation email
+# Add kids to your guardian roster using "create player" on the main dashboard page
+# Choose the class you want, register each kid and pay
+# Pay online via credit card or PayPal.

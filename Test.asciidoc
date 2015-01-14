@@ -1,14 +1,11 @@
-Header1
-=======
+San Antonio Scholastic Chess Schedule
+-------------------------------------
 
-This is *bold*
+Some tournaments are coming.
 
-Sections
+Examples
 ~~~~~~~~
 
 One +
 Two +
 
-Love it.
-
-Go to https://github.com/bwtaylor/chessflyers/wiki/Test[this page]

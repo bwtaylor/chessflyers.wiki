@@ -1,7 +1,7 @@
 San Antonio Scholastic Chess Schedule
 -------------------------------------
 
-Some tournaments are coming.
+Some tournaments are coming. Magic test string = happy12345happy67890 .
 
 Examples
 ~~~~~~~~

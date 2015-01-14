@@ -6,8 +6,8 @@ Registration
 ~~~~~~~~~~~~
 For NISD classes, register and pay here. For NEISD, you have to use their https://communityed.neisd.net[NEISD Community Education] site.
 
-To register using this site, follow thee three easy steps:
-# Sign In. You may have to https://castle-chess.org/users/sign_in[Sign Up] and repond to a validation email
-# Add kids to your guardian roster using "create player" on the main dashboard page
-# Choose the class you want, register each kid and pay
-# Pay online via credit card or PayPal.
+To register using this site, follow these easy steps:
+. Sign In. You may have to https://castle-chess.org/users/sign_in[Sign Up] and click a link in the validation email
+. Add kids to your guardian roster using "create player" on the main dashboard page
+. Choose the class you want, register each kid and pay
+. Pay online via credit card or PayPal.

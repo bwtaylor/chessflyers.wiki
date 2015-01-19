@@ -31,4 +31,10 @@ Running a smooth chess club is much easier if parents are involved. Based on the
 Registration
 ~~~~~~~~~~~~
 
-Registration will open here using this site. Payment may be made via credit card or PayPal transfer. 
+Register on this site by clicking the big "Register" button above. You'll need to create player records for your kids if you haven't done this already. This can be done on the dashboard, by clicking "Create Player". Be sure to enter the grade, address, and date of birth for your child. This will allow us to obtain a USCF ID from the US Chess Federation, a prerequisite to getting a chess rating. You may also use this mechanism to register for several chess tournaments over the year.
+
+Once you have player records for your kids, register them either individually from their player pages or at once from the "Register Players" page for the class listing under "Upcoming Events" on the dashboard. Just select an appropriate section and hit "Submit". This class has only one section. Once you hit "Submit", the fee and "Add to Cart" button will appear. 
+
+To pay, add items to your cart, then click checkout. Payment may be made using any major credit card. We use PayPal as our credit card processor. If you have a PayPal account, you may use it to pay, but this is *NOT* required: any standard credit or check card will do.
+
+The max class size is 50.

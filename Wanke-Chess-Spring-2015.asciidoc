@@ -1,3 +1,8 @@
+The Program is Full
+~~~~~~~~~~~~~~~~~~~
+
+We've reached our maximum capacity and can't accept any more students. 
+
 Wanke Chess, Spring 2015
 ------------------------
 

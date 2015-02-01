@@ -2,6 +2,7 @@ Final Results
 ~~~~~~~~~~~~~
 
 Here are the
+
 * http://www.uschess.org/msa/XtblMain.php?201501313952[Tournament Rating Report]
 * http://files.castle-chess.org/blattman_winter_2015_final_standings.pdf[Final Individual Standings]
 * http://files.castle-chess.org/blattman_winter_2015_final_team_standings.pdf[Final Team Standings]

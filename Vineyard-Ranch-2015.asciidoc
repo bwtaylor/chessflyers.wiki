@@ -1,8 +1,8 @@
 Vineyard Ranch 2015 Scholastic Chess Tournament
 -----------------------------------------------
  
-The tournament is complete. Here are the
-
+The tournament is complete. Here are the tournament's
+* http://www.uschess.org/msa/XtblMain.php?201504111982.0-15127606[Rating Report]
 * http://files.castle-chess.org/vineyard_ranch_2015_final_standings.pdf[Final Standings]
 * http://files.castle-chess.org/vineyard_ranch_2015_final_team_standings.pdf[Final Team Standings]
 

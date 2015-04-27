@@ -1,6 +1,10 @@
 4th Rackspace Scholastic Chess Tournament
 -----------------------------------------
 
+*UPDATE* Demand is high and space is limited. Section quotas will be enforced. Waiting lists will be processed based on initial registration timestamp. We will contact guardians via email if their players come off the waiting list.
+
+*UPDATE* We have split the Primary K-3 U400 section. Unrated players must play in the new Primary K-3 UNRATED section. This is a rated section for unrated players. We will handle USCF applications for these players.
+
 One-day 5 round scholastic tournament, with rated and unrated sections. 
 
 May 16, 2015. 7:30 AM - 5:30 PM
@@ -22,9 +26,10 @@ Rated and unrated sections will be offered. Any player with an existing USCF rat
 
 * Rated
 ** Sprout K-1 Open - for UNRATED, novice, and less experienced rated players 
+** Primary K-3 UNRATED - for new/unrated players
 ** Primary K-3 U400 - for UNRATED, novice, and less experienced rated players
 ** Primary K-3 Open - for experienced players 
-** Elementary 4-5 UNRATED - for new and unrated players
+** Elementary 4-5 UNRATED - for new/unrated players
 ** Elementary K-5 U400 - for less experienced rated players
 ** Elementary K-5 Open - for experienced players 
 ** Scholastic K-12 U600 - for intermediate players
@@ -37,6 +42,8 @@ Rated and unrated sections will be offered. Any player with an existing USCF rat
 Rated sections require current USCF Memberships. For Primary and Sprout "JTP" memberships may be used and will be processed free of charge as needed.
 
 The Elementary 4-5 Unrated section is a rated section for unrated players. Players will receive a free 1-year US Chess Federation membership and a rating after competing. Limit 6 per school. Space is limited: first come, first serve.
+
+The Primary K-3 Unrated is also a rated section for unrated players. We will obtain free "JTP" USCF IDs for all players in this section that need them.
 
 Registration
 ~~~~~~~~~~~~

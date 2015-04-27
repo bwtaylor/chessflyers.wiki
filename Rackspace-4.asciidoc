@@ -27,8 +27,8 @@ Rated and unrated sections will be offered. Any player with an existing USCF rat
 * Rated
 ** Sprout K-1 Open - for UNRATED, novice, and less experienced rated players 
 ** Primary K-3 UNRATED - for new/unrated players
-** Primary K-3 U400 - for UNRATED, novice, and less experienced rated players
-** Primary K-3 Open - for experienced players 
+** Primary K-3 U400 - for novice and less experienced rated players
+** Primary K-3 Open - for experienced rated players 
 ** Elementary 4-5 UNRATED - for new/unrated players
 ** Elementary K-5 U400 - for less experienced rated players
 ** Elementary K-5 Open - for experienced players 

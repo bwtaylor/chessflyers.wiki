@@ -1,7 +1,9 @@
 4th Rackspace Scholastic Chess Tournament
 -----------------------------------------
 
-*UPDATE* Demand is high and space is limited. Section quotas will be enforced. Waiting lists will be processed based on initial registration timestamp. We will contact guardians via email if their players come off the waiting list.
+*IMPORTANT UPDATE* All sections have reached their quota. Any new registrations or sections change attempts will go on the waiting list. Space may become available as players withdraw, but if you are on the waiting list, you should not assume you will play until you are contacted.
+ 
+Section quotas will be enforced.  Waiting lists will be processed based on initial registration timestamp. We will contact guardians via email if their players come off the waiting list.
 
 *UPDATE* We have split the Primary K-3 U400 section. Unrated players must play in the new Primary K-3 UNRATED section. This is a rated section for unrated players. We will handle USCF applications for these players.
 

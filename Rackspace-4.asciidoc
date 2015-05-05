@@ -1,9 +1,15 @@
 4th Rackspace Scholastic Chess Tournament
 -----------------------------------------
 
-*Registration has closed early.* All sections have reached and exceed their quota. There are enough players on the waiting list to fill fill the small number of spots that may come available due to withdraws or added capacity. If you are on the waiting list, there is no guarantee you will play. Here is the http://files.castle-chess.org/waitlist_faq.html[Waiting List FAQ]. 
+*Registration has closed early.* 
 
-Waiting lists will be processed based on initial registration timestamp until Friday evening, May 15. We will contact coaches and guardians via email if their players come off the waiting list.  Please contact us via email to withdraw players you know cannot play.
+All sections have reached and exceed their quota. 
+
+If you are on the waiting list, there is no guarantee you will play. Here is the http://files.castle-chess.org/waitlist_faq.html[Waiting List FAQ]. 
+
+Waiting lists will be processed until Friday evening, May 15. We will contact coaches and guardians via email if their players come off the waiting list. *Please contact us via email to withdraw players you know cannot play.*
+
+Anyone can see the tournament https://castle-chess.org/tournaments/rax4/registrations[registrations]. Sign in for full names.
 
 *UPDATE* We have split the Primary K-3 U400 section. Unrated players must play in the new Primary K-3 UNRATED section. This is a rated section for unrated players. We will handle USCF applications for these players.
 

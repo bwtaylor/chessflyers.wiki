@@ -13,9 +13,9 @@ Sections
 Unlike previous years, the class is now divided into sections, based on chess playing ability. This will address overcrowding issues and allow better instruction based on level. Coaches will review student qualifications for Intermediate and Advanced classes.
 
 There are three sections:
- * Beginner (Tuesday 3pm-4pm) - new to chess, white belts, gray belts, USCF rated < 250
- * Intermediate (Thursday 3pm-4pm) - yellow belt or higher, USCF rated > 250
- * Advanced (Thursday 4pm-5pm) - blue belt or higher, active tournament players, USCF rated > 600
+** Beginner (Tuesday 3pm-4pm) - new to chess, white belts, gray belts, USCF rated < 250
+** Intermediate (Thursday 3pm-4pm) - yellow belt or higher, USCF rated > 250
+** Advanced (Thursday 4pm-5pm) - blue belt or higher, active tournament players, USCF rated > 600
 
 The advanced class is described on a separate page and registers separately. The rest of this page concerns both the beginner and intermediate classes.
 

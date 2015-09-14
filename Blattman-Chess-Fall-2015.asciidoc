@@ -29,9 +29,9 @@ Class activities consist of a mix of chess instruction, playing "serious" games 
 Belt System
 ~~~~~~~~~~~
 
-Castle Chess uses a belt system, similar to martial arts, to track student advancement. Belts qualifications are based on a USCF rating criteria or coach's assessment.
+Castle Chess uses a belt system, similar to martial arts, to track student advancement. Belts qualifications are based on a USCF rating criteria or coach's assessment. 
 
-The belt system is described in more detail http://www.sacastle.org/belts.html[here].
+Belts are described http://www.sacastle.org/belts.html[here].
 
 Eligibility
 ~~~~~~~~~~~

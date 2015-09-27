@@ -46,10 +46,10 @@ There is *NO* "Playing Up" in Scholastic sections, but scholastic players may pl
 Schedule
 ~~~~~~~~
 
-8:30AM Adult Round 1 and Scholastic Round 1
-9:45AM Scholastic Round 2
-11:00AM Adult Round 2 and Scholastic Round 3
-12:30PM Scholastic Round 4
-1:45PM Adult Round 3 and Scholastic Round 5
-3:00PM Scholastic Awards
-4:00PM Adult Round 4
+  8:30AM Adult Round 1 and Scholastic Round 1
+  9:45AM Scholastic Round 2
+  11:00AM Adult Round 2 and Scholastic Round 3
+  12:30PM Scholastic Round 4
+  1:45PM Adult Round 3 and Scholastic Round 5
+  3:00PM Scholastic Awards
+  4:00PM Adult Round 4

@@ -3,7 +3,7 @@ Loyola Chess Club KickOff
 
 Come celebrate the opening of the Loyola Chess Club, San Antonio's new spot for chess. 
 
-This tournament is organized by the Loyola Chess Club. Castle Chess is providing registration services and tournament direction. 
+This tournament is organized by the Loyola Chess Club. Castle Chess provides registration services and tournament direction. 
 
 Location
 ~~~~~~~~
@@ -17,7 +17,9 @@ The tournament will take place at the Loyola Chess Club, in the Wonderland Mall 
 Format
 ~~~~~~
 
-All Sections are Swiss System format with G/45+10s increment time control. Clocks and notation are required. Players should bring their own clocks.
+All Sections are Swiss System format with G/45+10s increment time control. 
+
+Sets and boards will be provided. Clocks and notation are required. Players should bring their own clocks. 
 
 Sections
 ~~~~~~~~
@@ -29,15 +31,17 @@ All sections will be rated. USCF Membership is required.
 ** U1700
 ** U1300
 
+All ratings are based on the October 2015 rating supplement.
+
 Registration
 ~~~~~~~~~~~~
 
-Register online until 7pm Friday May 9. Onsite registration is allowed on 
+Register online until 7pm Friday May 9. All players paid at this time will be paired. Withdraw for a full refund by 7pm Friday May 9. Onsite registration is allowed Saturday Morning by 8:30 AM.
 
-Entry Fees are 
-* $40 for Open  with prizes for 1st-3rd of $240/$160/$80 
-* $30 for U1700 with prizes for 1st-3rd of $180/$120/$60
-* $20 for U1300 with prizes for 1st-3rd of $120/$80/$40  
+* Entry Fees and Prizes: 
+** $40 for Open  with prizes for 1st-3rd of $240/$160/$80 
+** $30 for U1700 with prizes for 1st-3rd of $180/$120/$60
+** $20 for U1300 with prizes for 1st-3rd of $120/$80/$40  
 
 Prizes in each section are based on 20 players and will be adjusted proportionally and independently in each section. Accelerated pairings will be used for sections with 20 or more.
 
@@ -50,3 +54,4 @@ Schedule
   1:00PM   Round 3
   3:45PM   Round 4
 
+Concession are available on site. The Mall's food court is nearby.

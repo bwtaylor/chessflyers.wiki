@@ -1,7 +1,7 @@
 Castle Chess Jamboree
 ---------------------
 
-A fast paced five round swiss tournament for scholastic and some adult players. Time control is G30+5s.
+A fast paced scholastic five round swiss tournament. Time control is G30+5s.
 
 Entry fee $12. You must pay register and pay online by Friday 7pm on Nov 20. No cash on-site. No walk ins.
 
@@ -14,6 +14,8 @@ Sections
 ** 6-12 MS/HS Open
 
 If sections grow too large, at TD discretion, they may be split based on the median rating, with unrated players going in the lower section. If this happens, team score will be combined using the top 4 scores from either section.
+
+JTP memberships allowed in K-3 only.
 
 Prizes
 ~~~~~~
@@ -36,3 +38,5 @@ Registration
 ~~~~~~~~~~~~
 
 Register online until 7pm Friday November 20. Click the big red "Register" button above. All players paid at this time will be paired in round 1 and do not need to "check in". Withdraw for a full refund by 7pm Friday Nov 20. 
+
+USCF membership required, but will be provided for free for Primary K-3 section participants. The first few unrated players to register in Elementary or MS/HS who are not USCF members will receive a free 1 year scholastic USCF membership.

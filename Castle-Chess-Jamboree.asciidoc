@@ -10,7 +10,7 @@ Sections
 
 * Three Sections
 ** K-3 Primary
-** K-3 Elementary 
+** K-5 Elementary 
 ** 6-12 MS/HS Open
 
 If sections grow too large, at TD discretion, they may be split based on the median rating, with unrated players going in the lower section. If this happens, team score will be combined using the top 4 scores from either section.

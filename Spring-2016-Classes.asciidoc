@@ -1,0 +1,14 @@
+Castle Chess Spring 2016 Chess Classes
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Castle Chess is pleased to offer after school chess classes at the schools listed below in Spring 2016. 
+
+Registration
+~~~~~~~~~~~~
+For NEISD classes, register via the https://communityed.neisd.net[NEISD Community Education] site.
+
+For NISD classes, register and pay here, by following these easy steps:
+
+. Sign In. You may have to https://castle-chess.org/users/sign_in[Sign Up] and click a link in the validation email
+. Add kids to your guardian roster using "create player" on the main dashboard page
+. Choose the class you want, register each kid and pay
+. Pay online via credit card or PayPal.
